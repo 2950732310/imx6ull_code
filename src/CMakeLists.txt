@@ -11,9 +11,10 @@ add_executable(mainapp ${SOURCES})
 target_include_directories(mainapp
     PRIVATE 
         ${CMAKE_SOURCE_DIR}/include
+        ${CMAKE_SOURCE_DIR}/common_libs/imx6ull_drive/include
 )
 
 # 链接第三方库和通用库
 target_link_libraries(mainapp PRIVATE 
                     example_lib 
-                    rk3568_drive_lib)
+                    imx6ull_drive_lib)

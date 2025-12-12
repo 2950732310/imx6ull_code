@@ -12,11 +12,9 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 
-# 添加第三方库
+# 添加第三方库子目录
 add_subdirectory(third_party)
-
-# 添加通用库
+# 添加通用库子目录
 add_subdirectory(common_libs)
-
-# 添加源代码目录
+# 添加源代码目录子目录
 add_subdirectory(src)

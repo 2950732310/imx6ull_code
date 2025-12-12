@@ -1,2 +1,2 @@
 # 添加通用库
-add_subdirectory(rk3568_drive)
+add_subdirectory(imx6ull_drive)

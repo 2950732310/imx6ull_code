@@ -1,12 +1,7 @@
-#include "hello.h"
-#include "serial.h"
+#include <iostream>
 
 int main() {
-    Hello hello;
-    hello.sayHello();
-    
-    SerialPort serial;
-    serial.open("/dev/ttyUSB0", 115200);
-    
-    return 0;
+
+  std::cout << "Hello, World!" << std::endl;
+  return 0;
 }
