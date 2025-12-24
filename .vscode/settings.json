@@ -8,7 +8,11 @@
         "--header-insertion-decorators",
         "--all-scopes-completion",
         "--enable-config",
-        "--fallback-style=llvm"
+        "--fallback-style=llvm",
+        /* 根据编译方式选择 */
+        "--compile-commands-dir=build_x86", 
+        //"--compile-commands-dir=build_arm",
+        "--query-driver=/opt/fsl-imx-x11/4.1.15-2.1.0/sysroots/x86_64-pokysdk-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-*"
     ],
     "C_Cpp.intelliSenseEngine": "disabled",
     "C_Cpp.autocomplete": "disabled",

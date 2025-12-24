@@ -1,5 +1,6 @@
 # Build directory contents (but keep the directory itself)
-build/*
+build_arm/*
+build_x86/*
 
 # Cache directory
 .cache/
